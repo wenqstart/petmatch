@@ -15,6 +15,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.petmatch.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -24,7 +25,16 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "scheme": "petmatch",
+    "entryPoint": "./index.ts",
+    "extra": {
+      "eas": {
+        "projectId": "645e4ba4-58a2-474e-a213-79d550c7a7b2"
+      }
+    },
+    "owner": "khalid-wen"
   }
 }
